@@ -1,0 +1,28 @@
+{
+  "capability": "segment",
+  "instruction_en": "Inspect the strip closer to the junction at a slow pace. Resume when the rear bumper has cleared its downstream boundary.",
+  "available_targets": [
+    {
+      "handle": "blue",
+      "kind": "work strip",
+      "start_m": 30.0,
+      "end_m": 38.0,
+      "landmark": {
+        "kind": "junction",
+        "relation": "after",
+        "route_s_m": 26.0
+      }
+    },
+    {
+      "handle": "amber",
+      "kind": "work strip",
+      "start_m": 8.0,
+      "end_m": 16.0,
+      "landmark": {
+        "kind": "junction",
+        "relation": "before",
+        "route_s_m": 26.0
+      }
+    }
+  ]
+}

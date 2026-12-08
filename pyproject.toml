@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dyla-drive"
+version = "1.0.0"
+description = "English route-target grounding and feedback-based reference planning for autonomous driving research"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+grounding = ["torch", "transformers", "peft", "safetensors", "accelerate"]
+
+[project.scripts]
+dyla-drive = "dyla_drive.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

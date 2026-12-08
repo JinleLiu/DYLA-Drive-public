@@ -1,0 +1,9 @@
+{
+  "accel_response": 0.35,
+  "anticipation": 1.05,
+  "deadline_s": 1.0,
+  "deceleration": 2.4,
+  "jerk": 3.8,
+  "service": 2.65,
+  "speed_response": 0.58
+}
